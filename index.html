@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cash Register</title>
+    <link rel="stylesheet" href="cash.css">
+</head>
+<body>
+    <div>
+        <button>English</button>
+        <button>French</button>
+    </div>
+    <div>
+        <input type="text" id="amount" oninput="prevent()" onblur="validate()"></input>
+    <!-- how do I allow only 0-9 space dot and comma only?-->
+    </div>
+    <div>
+        <button onclick="grasp()">Check what</button>
+    </div>
+    <div >
+    
+        <p id="display"></p>
+        
+    </div>
+    
+</body>
+<script src="cash.js"></script>
+</html>
