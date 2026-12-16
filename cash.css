@@ -2,3 +2,30 @@ body {
     background-color: teal;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
+
+.profile{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 1.586/1; 
+    background-color: #172b4d;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+    padding: 20px;
+    color: white; 
+
+}
+
+.card-header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+#profileImage {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}

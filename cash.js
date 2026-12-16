@@ -1,7 +1,8 @@
 let amountInFigures = document.getElementById('amount'); 
 let display = document.getElementById('display'); 
 let inputValue; //this will use the capture groups to register the amount as the user has input them. 
-
+let negative_positive; 
+let transformedValue ; 
 
 
 function prevent(){
@@ -25,9 +26,10 @@ function validate(){
     else {
        let result = amountInFigures.value.match(regex); 
        
-       inputValue = (result[1] || '') + result[2].replace(/[ ,\.]/g,'+'); 
+       inputValue =  result[2].replace(/[ ,\.]/g,'+'); 
+       negative_positive = result[1] == '-' ? 'Negative':''; 
 
-       console.log(result[2], inputValue); 
+       
     }
 
 }
@@ -36,9 +38,37 @@ function grasp(){
 
     //this is an event listener, anytime the button is clicked, it checks what is in the input and translates it. 
 
-    
-    let transformedValue ; 
+    if (inputValue.length > 12) {
 
-    display.innerHTML = transformedValue ? transformedValue : `We are working on the translation of ${inputValue}`; 
+        transformedValue = 'Trillions';
+    }
+
+    else if (inputValue.length > 9) {
+        transformedValue = 'Billions';
+
+    }
+
+    else if (inputValue.length > 6) {
+        transformedValue = 'Millions';
+
+    }
+
+
+    else if (inputValue.length > 3) {
+        transformedValue = 'Thousands';
+
+    }
+
+    else {
+        transformedValue = 'Units'; 
+    }
+    
+ 
+    console.log(transformedValue);
+
+    display.innerHTML = transformedValue ? transformedValue : `We are working on the translation of ${negative_positive}${inputValue}`; 
 
 }
+
+
+
