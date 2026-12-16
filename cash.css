@@ -21,6 +21,7 @@ body {
     flex-direction: row;
     align-items: center;
     gap: 12px;
+
 }
 
 #profileImage {
@@ -28,4 +29,5 @@ body {
     height: 55px;
     border-radius: 50%;
     object-fit: cover;
+    
 }
